@@ -1,0 +1,7 @@
+module:com.dictionary.app
+com.dictionary
+com.dictionary.exception
+com.dictionary.model
+com.dictionary.service
+com.dictionary.storage
+com.dictionary.validation

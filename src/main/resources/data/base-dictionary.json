@@ -1,0 +1,122 @@
+[
+  {
+    "word": "Algorithm",
+    "meaning": "A step-by-step method for solving a problem.",
+    "synonyms": ["procedure", "method"],
+    "antonyms": ["guess"],
+    "examples": ["Sorting uses a well-known algorithm."],
+    "partOfSpeech": "Noun",
+    "pronunciation": "AL-guh-rith-um",
+    "difficulty": "Beginner"
+  },
+  {
+    "word": "Resilient",
+    "meaning": "Able to recover quickly from difficulty.",
+    "synonyms": ["tough", "elastic"],
+    "antonyms": ["fragile"],
+    "examples": ["She stayed resilient under pressure."],
+    "partOfSpeech": "Adjective",
+    "pronunciation": "ri-ZIL-yuhnt",
+    "difficulty": "Intermediate"
+  },
+  {
+    "word": "Catalyst",
+    "meaning": "A person or thing that causes change.",
+    "synonyms": ["stimulus", "spark"],
+    "antonyms": ["hindrance"],
+    "examples": ["The mentor was a catalyst for growth."],
+    "partOfSpeech": "Noun",
+    "pronunciation": "KAT-uh-list",
+    "difficulty": "Intermediate"
+  },
+  {
+    "word": "Pragmatic",
+    "meaning": "Focused on practical results rather than theory.",
+    "synonyms": ["practical", "realistic"],
+    "antonyms": ["idealistic"],
+    "examples": ["They chose a pragmatic solution."],
+    "partOfSpeech": "Adjective",
+    "pronunciation": "prag-MAT-ik",
+    "difficulty": "Advanced"
+  },
+  {
+    "word": "Illuminate",
+    "meaning": "To light up or make something clear.",
+    "synonyms": ["light", "clarify"],
+    "antonyms": ["obscure"],
+    "examples": ["The report helped illuminate the issue."],
+    "partOfSpeech": "Verb",
+    "pronunciation": "ih-LOO-muh-nayt",
+    "difficulty": "Beginner"
+  },
+  {
+    "word": "Eloquent",
+    "meaning": "Fluent or persuasive in speaking or writing.",
+    "synonyms": ["articulate", "expressive"],
+    "antonyms": ["inarticulate"],
+    "examples": ["Her speech was eloquent and inspiring."],
+    "partOfSpeech": "Adjective",
+    "pronunciation": "EL-oh-kwent",
+    "difficulty": "Advanced"
+  },
+  {
+    "word": "Benevolent",
+    "meaning": "Well meaning and kindly.",
+    "synonyms": ["kind", "charitable"],
+    "antonyms": ["cruel"],
+    "examples": ["The benevolent donor funded the library."],
+    "partOfSpeech": "Adjective",
+    "pronunciation": "buh-NEV-uh-lent",
+    "difficulty": "Intermediate"
+  },
+  {
+    "word": "Diligent",
+    "meaning": "Having or showing care and persistence in work.",
+    "synonyms": ["hardworking", "careful"],
+    "antonyms": ["lazy"],
+    "examples": ["He was diligent about reviewing his notes."],
+    "partOfSpeech": "Adjective",
+    "pronunciation": "DIL-ih-jent",
+    "difficulty": "Intermediate"
+  },
+  {
+    "word": "Synthesis",
+    "meaning": "The combination of ideas to form a new whole.",
+    "synonyms": ["integration", "blend"],
+    "antonyms": ["analysis"],
+    "examples": ["The report offered a synthesis of the findings."],
+    "partOfSpeech": "Noun",
+    "pronunciation": "SIN-thuh-sis",
+    "difficulty": "Advanced"
+  },
+  {
+    "word": "Transient",
+    "meaning": "Lasting only for a short time.",
+    "synonyms": ["temporary", "fleeting"],
+    "antonyms": ["permanent"],
+    "examples": ["The storm caused transient outages."],
+    "partOfSpeech": "Adjective",
+    "pronunciation": "TRAN-zee-ent",
+    "difficulty": "Advanced"
+  },
+  {
+    "word": "Opaque",
+    "meaning": "Not able to be seen through; not transparent.",
+    "synonyms": ["cloudy", "murky"],
+    "antonyms": ["transparent"],
+    "examples": ["The glass was opaque and blocked the light."],
+    "partOfSpeech": "Adjective",
+    "pronunciation": "oh-PAYK",
+    "difficulty": "Beginner"
+  },
+  {
+    "word": "Vivid",
+    "meaning": "Producing powerful feelings or strong, clear images.",
+    "synonyms": ["bright", "lifelike"],
+    "antonyms": ["dull"],
+    "examples": ["She described the scene in vivid detail."],
+    "partOfSpeech": "Adjective",
+    "pronunciation": "VIV-id",
+    "difficulty": "Beginner"
+  }
+]
